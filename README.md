@@ -6,7 +6,9 @@ Find, label, and count products in a single photo with OpenCV and NumPy. The app
 
 The recording shows photo upload, colour picking, and detection on fruit and eggs.
 
-[Open the demo video](demo.mp4)
+https://github.com/user-attachments/assets/ea268e83-b12c-49f2-ba28-9addbb3d1053
+
+[Open the original MP4](demo.mp4)
 
 ## Run locally
 
