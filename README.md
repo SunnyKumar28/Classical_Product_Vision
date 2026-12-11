@@ -47,7 +47,7 @@ Results depend on how distinct the product colours are from each other and from 
 
 ## Run from the command line
 
-Use the included generated photo to see the built-in **Apple** and **Orange** presets.
+Use the included generated photo to see the built-in **Apple** and **Orange** presets. The example run found five apples and five oranges. See the [annotated image](outputs/example/annotated.jpg) and [detections CSV](outputs/example/detections.csv).
 
 ```bash
 .venv/bin/python detect.py examples/synthetic_fruit.png

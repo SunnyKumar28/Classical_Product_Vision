@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
-outputs/
+/outputs/*
+!/outputs/example/
+/outputs/example/*
+!/outputs/example/annotated.jpg
+!/outputs/example/detections.csv
