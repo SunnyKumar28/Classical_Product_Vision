@@ -4,4 +4,4 @@ __pycache__/
 !/outputs/example/
 /outputs/example/*
 !/outputs/example/annotated.jpg
-!/outputs/example/detections.csv
+!/outputs/example/apples_and_mandarins.csv

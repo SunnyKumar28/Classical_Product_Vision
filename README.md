@@ -47,10 +47,13 @@ Results depend on how distinct the product colours are from each other and from 
 
 ## Run from the command line
 
-Use the included generated photo to see the built-in **Apple** and **Orange** presets. The example run found five apples and five oranges. See the [annotated image](outputs/example/annotated.jpg) and [detections CSV](outputs/example/detections.csv).
+The example photo contains three apples and three mandarins. The app labels the mandarins **Orange**. See the [input photo](examples/apples_and_mandarins.jpg), [annotated image](outputs/example/annotated.jpg), and [detections CSV](outputs/example/apples_and_mandarins.csv). [Photo source on Jimoty](https://jmty.jp/aichi/sale-food/article-1mkoy5).
 
 ```bash
-.venv/bin/python detect.py examples/synthetic_fruit.png
+.venv/bin/python detect.py examples/apples_and_mandarins.jpg \
+  --min-saturation 100 --min-area .007 \
+  --sample Apple:255,94 --sample Apple:245,130 \
+  --sample Orange:138,215 --sample Orange:365,126
 ```
 
 For your own products, pass sample points as `LABEL:X,Y` in original image pixels.
